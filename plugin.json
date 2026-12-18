@@ -1,0 +1,17 @@
+{
+  "name": "ceo-annual-shareholder-letter",
+  "displayName": "Viết Thư gửi cổ đông, nhân sự và đối tác tổng kết năm minh bạch",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ceo-annual-shareholder-letter",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Viết Thư gửi cổ đông, nhân sự và đối tác tổng kết năm minh bạch - CEO soạn thảo Bức thư thường niên (Annual Letter) theo phong cách minh bạch | AI Skill Chiến lược CEO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ceo-annual-shareholder-letter cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ceo-annual-shareholder-letter"
+  ]
+}
